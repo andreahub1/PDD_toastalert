@@ -1,0 +1,46 @@
+body {
+    background-color: #ffe6f0;
+    font-family: Arial;
+}
+
+.contenedor {
+    background: white;
+    width: 400px;
+    margin: auto;
+    margin-top: 100px;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+h2 {
+    color: #ff4da6;
+}
+
+.boton-alerta {
+    background: #ff66b2;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+.boton-toast {
+    background: #ff99cc;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+.oculto {
+    display: none;
+}
+
+.contenedor-toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
